@@ -1,0 +1,37 @@
+{
+  "name": "cca-marketplace",
+  "owner": {
+    "name": "Blake Sims",
+    "email": "blake@blakesims.com"
+  },
+  "metadata": {
+    "description": "Claude Code Architects — plugins for building real projects with a structured workflow",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cca-plugin",
+      "source": {
+        "source": "github",
+        "repo": "blakesims/cca-plugin"
+      },
+      "description": "Student-facing plugin: guided PRD creation, starter kits, and orchestrated builds with review gates",
+      "version": "0.1.0",
+      "author": {
+        "name": "Blake Sims"
+      }
+    },
+    {
+      "name": "task-workflow",
+      "source": {
+        "source": "github",
+        "repo": "blakesims/task-workflow-plugin"
+      },
+      "description": "Build engine: planner, executor, and code reviewer agents for phased development",
+      "version": "0.1.0",
+      "author": {
+        "name": "Blake Sims"
+      }
+    }
+  ]
+}
